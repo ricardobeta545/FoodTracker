@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN</title>
+    <link rel="stylesheet" href="./Views/Resources/Css/index.css">
+</head>
+<body>
+
+    <div class="container-login">
+        <div class="lado-izquierda">
+            <img src="./Views/Resources/Img/Recurso 2.png" alt="" class="logo">
+            <div class="linea"></div>
+            <div class="container-campos">
+                <input type="text" name="usuario" id="usuario" placeholder="USUARIO">
+                <span id="errorUsuario" class="error"></span>
+
+                <input type="password" name="contrasena" id="contrasena" placeholder="PASSWORD">
+                <span id="errorPass" class="error"></span>
+            </div>
+        <div class="checkbox-container">
+            <input type="checkbox" id="mantener">
+            <label for="mantener">Mantener la sesión abierta</label>
+        </div>
+        <button type="button" id="btnLogin">INGRESAR</button>
+
+        </div>
+
+        <div class="lado-derecha">
+        </div>
+    </div>
+
+    <script src="./Views/Resources/Js/boton.js"></script>
+</body>
+</html>
